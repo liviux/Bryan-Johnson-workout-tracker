@@ -1,0 +1,45 @@
+name: Build shared coach voices
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - voice: af_heart
+            mode: "--default"
+          - voice: af_bella
+            mode: ""
+          - voice: am_michael
+            mode: ""
+          - voice: am_puck
+            mode: ""
+          - voice: bf_emma
+            mode: ""
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
+        with:
+          node-version: 22
+      - id: changes
+        run: node voice/build-packs.js ${{ matrix.voice }} --mp3 ${{ matrix.mode }} --check >> "$GITHUB_OUTPUT"
+      - if: steps.changes.outputs.needed == 'true'
+        run: npm run voice:install
+      - if: steps.changes.outputs.needed == 'true'
+        run: node voice/build-packs.js ${{ matrix.voice }} --mp3 ${{ matrix.mode }}
+      - if: steps.changes.outputs.needed == 'true'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: coach-${{ matrix.voice }}
+          path: |
+            voice/default/${{ matrix.voice }}.json
+            voice/default/${{ matrix.voice }}/
+            voice/packs/${{ matrix.voice }}.json
+            voice/packs/${{ matrix.voice }}/
+          retention-days: 1
+          if-no-files-found: ignore

@@ -1,0 +1,23 @@
+# Your personal data (profile, daily logs). Never committed.
+/data/
+
+# Generated speech packs from the build, and release archives
+/voice/packs/
+/dist/
+
+# Downloaded and generated speech cache
+/voice/language-audio/
+
+# Dependencies
+node_modules/
+/.voice/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Translation build cache
+/scripts/i18n-cache.json

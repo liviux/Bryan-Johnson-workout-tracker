@@ -1,0 +1,378 @@
+{
+  "version": 1,
+  "tag": "voices-v1",
+  "base": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1",
+  "voices": {
+    "af_bella": {
+      "file": "af_bella.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/af_bella.tar.gz",
+      "sha256": "480864905f7750ffd348ba93c7ab97151da5e8e57d9bd5542980a2351b19865b",
+      "bytes": 20177771,
+      "clips": 1353
+    },
+    "am_michael": {
+      "file": "am_michael.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/am_michael.tar.gz",
+      "sha256": "a7fadfb1b56091f09bd7e3a552c54047eeaeef3ef2066484b2ec7263f12f2105",
+      "bytes": 22269827,
+      "clips": 1353
+    },
+    "am_puck": {
+      "file": "am_puck.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/am_puck.tar.gz",
+      "sha256": "757c67e1df079ce01d12780f50394dda00a78b9a084b45dab315f5b69944509c",
+      "bytes": 19887309,
+      "clips": 1353
+    },
+    "bf_emma": {
+      "file": "bf_emma.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/bf_emma.tar.gz",
+      "sha256": "3b1d6c82abc3b94205e1e8f38bb91e3c81378393bd0264951a6846afc5594be9",
+      "bytes": 20780281,
+      "clips": 1353
+    },
+    "zh_xiaoxiao": {
+      "file": "zh_xiaoxiao.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/zh_xiaoxiao.tar.gz",
+      "sha256": "e4f5a83b954ac9856e2c8d84b59cc024c9d443fbc68d71e60ad3f57f1af9decb",
+      "bytes": 24100066,
+      "clips": 1222
+    },
+    "es_elvira": {
+      "file": "es_elvira.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/es_elvira.tar.gz",
+      "sha256": "688349f4d3a6fbd5dd380f43f4e01fde9a53bef037eb61fae2599c6ca6f50f18",
+      "bytes": 27967528,
+      "clips": 1288
+    },
+    "ar_zariyah": {
+      "file": "ar_zariyah.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ar_zariyah.tar.gz",
+      "sha256": "52668d3d6c1a8893989776c64de61d1b571e25c240d094a081030418b22cf6f7",
+      "bytes": 33954698,
+      "clips": 1272
+    },
+    "hi_swara": {
+      "file": "hi_swara.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/hi_swara.tar.gz",
+      "sha256": "f0d93b198415224497ec97a7e57e6709f9184498a56608759626b198b54f19e7",
+      "bytes": 29646551,
+      "clips": 1224
+    },
+    "pt_francisca": {
+      "file": "pt_francisca.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/pt_francisca.tar.gz",
+      "sha256": "2e48b1c077437faa04e0925151ce95e4ee08697fcdbf86e9c426a6e62c7a8bb5",
+      "bytes": 27688331,
+      "clips": 1280
+    },
+    "ru_svetlana": {
+      "file": "ru_svetlana.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ru_svetlana.tar.gz",
+      "sha256": "07536ed5af7014d305296c62651ed212525212fb64950e54e48f3cfffb358369",
+      "bytes": 28892885,
+      "clips": 1271
+    },
+    "ja_nanami": {
+      "file": "ja_nanami.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ja_nanami.tar.gz",
+      "sha256": "9e7517094d7b5f5abbaa64ca4f110b5823fe9c92f2a37abfdfa9f62515b996e6",
+      "bytes": 29459209,
+      "clips": 1212
+    },
+    "fr_denise": {
+      "file": "fr_denise.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/fr_denise.tar.gz",
+      "sha256": "31f2f95aa907dd37e755e0052a71047f86670d23a469c54243cd8a8a27dadf96",
+      "bytes": 26588440,
+      "clips": 1279
+    },
+    "de_katja": {
+      "file": "de_katja.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/de_katja.tar.gz",
+      "sha256": "227db99ef25098ef41521c8f0a9de58b60b9c1480baedff7f587b7ac86a9775d",
+      "bytes": 29844965,
+      "clips": 1288
+    },
+    "id_gadis": {
+      "file": "id_gadis.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/id_gadis.tar.gz",
+      "sha256": "adaf85b4db63b3fa6845b7a1a7051b43419619eb411c153c331127ca405532c8",
+      "bytes": 32295898,
+      "clips": 1270
+    },
+    "bn_nabanita": {
+      "file": "bn_nabanita.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/bn_nabanita.tar.gz",
+      "sha256": "fb6966c66196a599fb83eb4c4f357de98111b7ed1c8c4fe9478bd3f7d76f2cd7",
+      "bytes": 23464375,
+      "clips": 1224
+    },
+    "tr_emel": {
+      "file": "tr_emel.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/tr_emel.tar.gz",
+      "sha256": "de1dd8332379702feb236d7a018771eec6ae3c3dd7574b231b41bef93c0a71a9",
+      "bytes": 28192001,
+      "clips": 1277
+    },
+    "vi_hoaimy": {
+      "file": "vi_hoaimy.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/vi_hoaimy.tar.gz",
+      "sha256": "154df1e0782eb0c138ef833c53a9c143c3d26cc1f0d1c9006d103653a72f7065",
+      "bytes": 23574388,
+      "clips": 1264
+    },
+    "ko_sunhi": {
+      "file": "ko_sunhi.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ko_sunhi.tar.gz",
+      "sha256": "79549bc1d55ade956232165d094f2fb040fa00886d27109e1e330cca02ec20f9",
+      "bytes": 27155561,
+      "clips": 1290
+    },
+    "it_elsa": {
+      "file": "it_elsa.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/it_elsa.tar.gz",
+      "sha256": "591ab098a5ce16b12b8bfac162d0bbcf8b32c10e0d07b7445470d182fedb7540",
+      "bytes": 27967476,
+      "clips": 1280
+    },
+    "fa_dilara": {
+      "file": "fa_dilara.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/fa_dilara.tar.gz",
+      "sha256": "4884459d5c8b55423dcc0abbcdcabfbe717389056d1803a0241d20ef9bb66155",
+      "bytes": 27452286,
+      "clips": 1285
+    },
+    "ur_uzma": {
+      "file": "ur_uzma.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ur_uzma.tar.gz",
+      "sha256": "4578044fd21d791787e572402a4bb483b3497a234cf7c9124d1bf7aba01a2420",
+      "bytes": 26133491,
+      "clips": 1240
+    },
+    "pl_zofia": {
+      "file": "pl_zofia.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/pl_zofia.tar.gz",
+      "sha256": "c78b70599055d878afa28c5abce88197496af08ff8670a9a6204e9798b061be0",
+      "bytes": 27097149,
+      "clips": 1272
+    },
+    "th_premwadee": {
+      "file": "th_premwadee.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/th_premwadee.tar.gz",
+      "sha256": "9f69d1f0358074ed982c62b7867ead036a46ab0368ba83bea0dc9cbc519b4b24",
+      "bytes": 22073779,
+      "clips": 1213
+    },
+    "nl_colette": {
+      "file": "nl_colette.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/nl_colette.tar.gz",
+      "sha256": "0c04d7b884e95ca622d5cf0d9fe1e59b5f38198f64fe2914e50c5cf05c6ae689",
+      "bytes": 29583399,
+      "clips": 1288
+    },
+    "ms_yasmin": {
+      "file": "ms_yasmin.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ms_yasmin.tar.gz",
+      "sha256": "603ecb12b338bbf2de72ddb1b48cfefb4b80189eadbe886255b2be5f7c192373",
+      "bytes": 31337904,
+      "clips": 1284
+    },
+    "ro_alina": {
+      "file": "ro_alina.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ro_alina.tar.gz",
+      "sha256": "71ead6615deeb60b00caf59be6e1d8bbfb5306a3223e124206ac05eb13bc1a0a",
+      "bytes": 27834791,
+      "clips": 1288
+    },
+    "ph_blessica": {
+      "file": "ph_blessica.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ph_blessica.tar.gz",
+      "sha256": "cd8e99e0a22ff79acba5da435503b055a6c46372b092a33423d572514109bd89",
+      "bytes": 28716738,
+      "clips": 1334
+    },
+    "uk_polina": {
+      "file": "uk_polina.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/uk_polina.tar.gz",
+      "sha256": "337097cf345798a8b34753604085c33de48460b312cdbbe45071aa65dda28a1a",
+      "bytes": 27930432,
+      "clips": 1271
+    },
+    "sw_zuri": {
+      "file": "sw_zuri.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sw_zuri.tar.gz",
+      "sha256": "39a04ef5d3c9e605de200533495983b3d21290ba4d60acf490f4a2524c39d301",
+      "bytes": 29197140,
+      "clips": 1280
+    },
+    "el_athina": {
+      "file": "el_athina.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/el_athina.tar.gz",
+      "sha256": "c061e0b02b49f1223c8813b7134a863e3dd8dbaa389d8555741ef42a8f3bb0f8",
+      "bytes": 25047402,
+      "clips": 1295
+    },
+    "cs_vlasta": {
+      "file": "cs_vlasta.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/cs_vlasta.tar.gz",
+      "sha256": "ac928b27e6e16f27ae66b280be5d472b1e7669a5d38e84764c188cd7dd5c53ee",
+      "bytes": 28904403,
+      "clips": 1278
+    },
+    "sv_sofie": {
+      "file": "sv_sofie.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sv_sofie.tar.gz",
+      "sha256": "85639e2b270e3cd04cac256203e6ade21f4dc650fa77f69974d4d34f05921256",
+      "bytes": 28709497,
+      "clips": 1290
+    },
+    "hu_noemi": {
+      "file": "hu_noemi.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/hu_noemi.tar.gz",
+      "sha256": "5dc2571d3e0a50cd470e74cd62cda66409c0fd9a3e156dd0cdf6c07528801857",
+      "bytes": 30647238,
+      "clips": 1287
+    },
+    "he_hila": {
+      "file": "he_hila.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/he_hila.tar.gz",
+      "sha256": "bb81d5426402c7f4b716c5b46d418d98c4e48535e6e04c73128e60c17f41ec02",
+      "bytes": 27096772,
+      "clips": 1267
+    },
+    "da_christel": {
+      "file": "da_christel.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/da_christel.tar.gz",
+      "sha256": "4566194d05ca5edcd0826ac8d7d5d896a6f98c2d1240b81651839cae3fdd190f",
+      "bytes": 24319634,
+      "clips": 1328
+    },
+    "fi_noora": {
+      "file": "fi_noora.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/fi_noora.tar.gz",
+      "sha256": "79401d9da0c4858e0f80016f439f0209137d3d9a623acb6c69b8fcccf6e45e91",
+      "bytes": 29000285,
+      "clips": 1288
+    },
+    "no_pernille": {
+      "file": "no_pernille.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/no_pernille.tar.gz",
+      "sha256": "52c2cdf926dd61ad15abf8861be7b1af60d8dce972606635a7ed554bb308fe30",
+      "bytes": 23800709,
+      "clips": 1324
+    },
+    "bg_kalina": {
+      "file": "bg_kalina.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/bg_kalina.tar.gz",
+      "sha256": "77418f813757c134ea3ebd9c6cb0469e32d8240c577b16c1f128c40a7d3f4dfe",
+      "bytes": 30491932,
+      "clips": 1283
+    },
+    "sk_viktoria": {
+      "file": "sk_viktoria.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sk_viktoria.tar.gz",
+      "sha256": "7969cdfce2788a02382ebf39ae4f9159ed517741f41fcf51a3841a0c97d230f0",
+      "bytes": 27617132,
+      "clips": 1276
+    },
+    "hr_gabrijela": {
+      "file": "hr_gabrijela.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/hr_gabrijela.tar.gz",
+      "sha256": "c24a9f3b542e1ed70537e2d7411f52a60cbb1444d6eec75c2f93279571890a2e",
+      "bytes": 28795651,
+      "clips": 1287
+    },
+    "sr_sophie": {
+      "file": "sr_sophie.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sr_sophie.tar.gz",
+      "sha256": "acf1b8a7f0ff399faaa07adfd5a7c43c209e031584ec4f5c86e3ab9437ec8a5f",
+      "bytes": 25702623,
+      "clips": 1271
+    },
+    "lt_ona": {
+      "file": "lt_ona.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/lt_ona.tar.gz",
+      "sha256": "5358161b63d4ad6497860a0e3ca6f8e03e4270bf7522f4f9b53d71dd6214cf76",
+      "bytes": 31480140,
+      "clips": 1289
+    },
+    "sl_petra": {
+      "file": "sl_petra.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sl_petra.tar.gz",
+      "sha256": "a0fbc967f4ff5c44562a2c28bcebdc3921dab81c8646d79c4d166d1e7d03f377",
+      "bytes": 26880709,
+      "clips": 1293
+    },
+    "lv_everita": {
+      "file": "lv_everita.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/lv_everita.tar.gz",
+      "sha256": "ea86019a82964b683e96f0ae01bd527ebe53b3a295dc0496dbcc8ca4253e2fe2",
+      "bytes": 28976854,
+      "clips": 1291
+    },
+    "et_anu": {
+      "file": "et_anu.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/et_anu.tar.gz",
+      "sha256": "8a476a3ab2033501c7c3a834458a84be98bc282b662992b3a0d2b351118d7e96",
+      "bytes": 26463478,
+      "clips": 1288
+    },
+    "ca_joana": {
+      "file": "ca_joana.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ca_joana.tar.gz",
+      "sha256": "7c03046807103b3d490c39ca2c6d005ebff30bbc3755bdfef36bf61bcbe0a236",
+      "bytes": 32751506,
+      "clips": 1287
+    },
+    "is_gudrun": {
+      "file": "is_gudrun.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/is_gudrun.tar.gz",
+      "sha256": "c01e963dcf5123d6c71a653cc183c035c3f1ad575e9f75b213f3e06f6b48aed5",
+      "bytes": 25067788,
+      "clips": 1310
+    },
+    "af_adri": {
+      "file": "af_adri.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/af_adri.tar.gz",
+      "sha256": "1ed074239739301f928d0d32a8b63208e137db0127db7625f75ef97f5166982c",
+      "bytes": 25319193,
+      "clips": 1296
+    },
+    "sq_anila": {
+      "file": "sq_anila.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/sq_anila.tar.gz",
+      "sha256": "482a774d4c28472c90fd23cb66bcb8014f39585b113cda05cc782d682b6a1f2f",
+      "bytes": 26967068,
+      "clips": 1276
+    },
+    "mk_marija": {
+      "file": "mk_marija.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/mk_marija.tar.gz",
+      "sha256": "ec95f6d5ab6a5b26b1762dc7b39c9a6b3a01ed94c521b3f7a590ae1cf0f69ca7",
+      "bytes": 26931805,
+      "clips": 1273
+    },
+    "bs_vesna": {
+      "file": "bs_vesna.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/bs_vesna.tar.gz",
+      "sha256": "b9988df391f3f5a1ee136946d2228aa4a3d9f96357344f0934a30ba51fb959a4",
+      "bytes": 27143873,
+      "clips": 1290
+    },
+    "ka_eka": {
+      "file": "ka_eka.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/ka_eka.tar.gz",
+      "sha256": "a75c00550999dbd5acdadc5b277997fd80a42a0a77a603741628d6281086bbb0",
+      "bytes": 26988722,
+      "clips": 1269
+    },
+    "az_banu": {
+      "file": "az_banu.tar.gz",
+      "url": "https://github.com/liviux/Bryan-Johnson-workout-tracker/releases/download/voices-v1/az_banu.tar.gz",
+      "sha256": "7d3a89b1d829faa2aa1968b54d6b5839caf3ee0fd39c859be1535c16ffe490df",
+      "bytes": 27072187,
+      "clips": 1285
+    }
+  }
+}
