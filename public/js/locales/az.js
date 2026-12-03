@@ -4350,6 +4350,7 @@ export default {
   "Where": "Harada",
   "Where are you starting from?": "Haradan başlayırsan?",
   "Where to look:": "Hara baxmaq lazımdır:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Taymer geri sayarkən, məşq jurnalı artıq öz-özünə sürüşmür. Günlük böyüyür ki, taymer görünür.",
   "Whole Body Health Physical Therapy": "Bütün Bədən Sağlamlığı Fiziki Müalicə",
   "Whole foot on the step": "Bütün ayaq addımda",
   "Why days were skipped": "Niyə günlər qaçırdı",

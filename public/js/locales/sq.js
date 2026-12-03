@@ -4350,6 +4350,7 @@ export default {
   "Where": "Ku",
   "Where are you starting from?": "Nga po filloni?",
   "Where to look:": "Ku të shikoni:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Ndërsa një kohëmatës numëron mbrapsht, regjistri i ushtrimeve nuk lëviz më vetë. Regjistri rritet në mënyrë që kohëmatësi të qëndrojë në pamje.",
   "Whole Body Health Physical Therapy": "Terapia fizike e shëndetit të gjithë trupit",
   "Whole foot on the step": "E gjithë këmbën në hap",
   "Why days were skipped": "Pse u anashkaluan ditët",

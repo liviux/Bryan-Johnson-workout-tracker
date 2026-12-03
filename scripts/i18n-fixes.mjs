@@ -105,6 +105,7 @@ export const fixes = {
   },
   uk: {
     "Every voice in Voice coach now has its own download button, including all five English voices and each translated language. Selecting a voice still starts its download when coaching is on.": "У розділі «Голосовий тренер» кожен голос тепер має власну кнопку завантаження, включно з усіма п’ятьма голосами англійською мовою та кожною мовою перекладу. Вибір голосу все одно починає його завантаження, коли ввімкнено навчання.",
+    "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Поки таймер веде зворотний відлік, журнал вправ більше не прокручується сам по собі. Журнал збільшується, тому таймер залишається в полі зору.",
   },
   sv: {
     "Every voice in Voice coach now has its own download button, including all five English voices and each translated language. Selecting a voice still starts its download when coaching is on.": "Varje röst i «Röstcoach» har nu sin egen nedladdningsknapp, inklusive alla fem engelska rösterna och varje översatt språk. Att välja en röst startar fortfarande nedladdningen när coaching är på.",
@@ -124,6 +125,7 @@ export const fixes = {
   },
   sl: {
     "Every voice in Voice coach now has its own download button, including all five English voices and each translated language. Selecting a voice still starts its download when coaching is on.": "Vsak glas v «Glasovni trener» ima zdaj svoj gumb za prenos, vključno z vsemi petimi angleškimi glasovi in vsakim prevedenim jezikom. Če izberete glas, se še vedno začne prenos, ko je vklopljeno poučevanje.",
+    "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Medtem ko časovnik odšteva, se dnevnik vadbe ne pomika več sam. Dnevnik raste, tako da časovnik ostane na vidiku.",
   },
   lv: {
     "Every voice in Voice coach now has its own download button, including all five English voices and each translated language. Selecting a voice still starts its download when coaching is on.": "Katrai balsij sadaļā «Balss treneris» tagad ir sava lejupielādes poga, tostarp visas piecas angļu valodas balsis un katra tulkotā valoda. Balss atlase joprojām sāk lejupielādi, kad apmācība ir ieslēgta.",

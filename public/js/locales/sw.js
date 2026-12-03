@@ -4350,6 +4350,7 @@ export default {
   "Where": "Wapi",
   "Where are you starting from?": "Unaanzia wapi?",
   "Where to look:": "Mahali pa kuangalia:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Wakati kipima muda kinapungua, logi ya mazoezi haisogei tena yenyewe. Kumbukumbu hukua kwa hivyo kipima muda kibaki kitazamwe.",
   "Whole Body Health Physical Therapy": "Tiba ya Kimwili ya Afya ya Mwili Mzima",
   "Whole foot on the step": "Mguu mzima kwenye hatua",
   "Why days were skipped": "Kwanini siku zilirukwa",

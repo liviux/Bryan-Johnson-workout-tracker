@@ -4350,6 +4350,7 @@ export default {
   "Where": "Waar",
   "Where are you starting from?": "Waar begin je?",
   "Where to look:": "Waar te kijken:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Terwijl een timer aftelt, scrollt het trainingslogboek niet langer zelfstandig. Het logboek groeit zodat de timer in beeld blijft.",
   "Whole Body Health Physical Therapy": "Fysiotherapie voor het hele lichaam",
   "Whole foot on the step": "Hele voet op de trede",
   "Why days were skipped": "Waarom dagen werden overgeslagen",

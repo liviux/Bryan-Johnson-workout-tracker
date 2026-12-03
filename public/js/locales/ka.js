@@ -4350,6 +4350,7 @@ export default {
   "Where": "სად",
   "Where are you starting from?": "საიდან იწყებ?",
   "Where to look:": "სად უნდა ვეძებოთ:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "სანამ ტაიმერი ითვლის, სავარჯიშო ჟურნალი თავისთავად აღარ მოძრაობს. ჟურნალი იზრდება ისე, რომ ტაიმერი რჩება ხედში.",
   "Whole Body Health Physical Therapy": "მთელი სხეულის ჯანმრთელობა ფიზიკური თერაპია",
   "Whole foot on the step": "მთელი ფეხი საფეხურზე",
   "Why days were skipped": "რატომ გამოტოვეს დღეები",

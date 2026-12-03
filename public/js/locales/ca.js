@@ -4350,6 +4350,7 @@ export default {
   "Where": "On",
   "Where are you starting from?": "D'on partes?",
   "Where to look:": "On buscar:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Mentre un temporitzador fa el compte enrere, el registre d'exercicis ja no es desplaça per si mateix. El registre creix perquè el temporitzador es mantingui a la vista.",
   "Whole Body Health Physical Therapy": "Teràpia Física per a la salut del cos sencer",
   "Whole foot on the step": "Peu sencer al pas",
   "Why days were skipped": "Per què es van saltar dies",

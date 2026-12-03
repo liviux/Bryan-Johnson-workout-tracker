@@ -4350,6 +4350,7 @@ export default {
   "Where": "saan",
   "Where are you starting from?": "Saan ka ba nagsisimula?",
   "Where to look:": "Kung saan titingnan:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Habang nagbibilang ang isang timer, hindi na mag-i-scroll ang log ng ehersisyo. Lumalaki ang log kaya nananatiling nakikita ang timer.",
   "Whole Body Health Physical Therapy": "Kalusugan ng Buong Katawan Physical Therapy",
   "Whole foot on the step": "Buong paa sa hakbang",
   "Why days were skipped": "Bakit nilalaktawan ang mga araw",

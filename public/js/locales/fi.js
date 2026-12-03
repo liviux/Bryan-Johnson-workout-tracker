@@ -4350,6 +4350,7 @@ export default {
   "Where": "Jossa",
   "Where are you starting from?": "Mistä aloitat?",
   "Where to look:": "Mistä etsiä:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Kun ajastin laskee alaspäin, harjoitusloki ei enää rullaa itsestään. Loki kasvaa, joten ajastin pysyy näkyvissä.",
   "Whole Body Health Physical Therapy": "Koko kehon terveyden fysioterapia",
   "Whole foot on the step": "Koko jalka askelmassa",
   "Why days were skipped": "Miksi päivät jäivät väliin",

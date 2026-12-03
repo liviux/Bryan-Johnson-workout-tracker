@@ -4350,6 +4350,7 @@ export default {
   "Where": "ที่ไหน",
   "Where are you starting from?": "คุณจะเริ่มจากตรงไหน?",
   "Where to look:": "จะดูได้ที่ไหน:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "ขณะที่ตัวจับเวลานับถอยหลัง บันทึกการออกกำลังกายจะไม่เลื่อนด้วยตัวเองอีกต่อไป บันทึกจะขยายใหญ่ขึ้นเพื่อให้ตัวจับเวลายังคงอยู่ในมุมมอง",
   "Whole Body Health Physical Therapy": "สุขภาพร่างกาย กายภาพบำบัด",
   "Whole foot on the step": "ก้าวเท้าเต็มขั้น",
   "Why days were skipped": "เหตุใดวันจึงถูกข้ามไป",

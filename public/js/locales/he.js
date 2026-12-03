@@ -4350,6 +4350,7 @@ export default {
   "Where": "אֵיפֹה",
   "Where are you starting from?": "מאיפה אתה מתחיל?",
   "Where to look:": "איפה לחפש:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "בעוד טיימר סופר לאחור, יומן התרגילים כבר לא גולל לבד. היומן גדל כך שהטיימר נשאר בתצוגה.",
   "Whole Body Health Physical Therapy": "פיזיותרפיה לבריאות כל הגוף",
   "Whole foot on the step": "רגל שלמה על המדרגה",
   "Why days were skipped": "מדוע דילגו על ימים",

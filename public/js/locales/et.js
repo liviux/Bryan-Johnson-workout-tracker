@@ -4350,6 +4350,7 @@ export default {
   "Where": "Kus",
   "Where are you starting from?": "Kust sa alustad?",
   "Where to look:": "Kust otsida:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Kuni taimer loeb alla, ei keri treeninglogi enam iseenesest. Logi kasvab, nii et taimer jääb nähtavale.",
   "Whole Body Health Physical Therapy": "Kogu keha tervise füsioteraapia",
   "Whole foot on the step": "Terve jalg astmel",
   "Why days were skipped": "Miks päevad vahele jäid",

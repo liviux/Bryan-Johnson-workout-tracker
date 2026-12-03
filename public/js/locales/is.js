@@ -4350,6 +4350,7 @@ export default {
   "Where": "Hvar",
   "Where are you starting from?": "Hvaðan ertu að byrja?",
   "Where to look:": "Hvar á að leita:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Á meðan tímamælir telur niður, flettir æfingaskráin ekki lengur af sjálfu sér. Loginn stækkar þannig að tímamælirinn sést áfram.",
   "Whole Body Health Physical Therapy": "Heilsa Heilsa Sjúkraþjálfun",
   "Whole foot on the step": "Allur fótur á þrepinu",
   "Why days were skipped": "Hvers vegna var dögum sleppt",

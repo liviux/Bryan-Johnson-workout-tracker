@@ -4350,6 +4350,7 @@ export default {
   "Where": "کجا",
   "Where are you starting from?": "از کجا شروع می کنی؟",
   "Where to look:": "کجا نگاه کنیم:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "در حالی که یک تایمر شمارش معکوس می کند، گزارش تمرین دیگر به خودی خود پیمایش نمی کند. گزارش رشد می کند تا تایمر در دید باقی بماند.",
   "Whole Body Health Physical Therapy": "فیزیوتراپی سلامت کل بدن",
   "Whole foot on the step": "تمام پا روی پله",
   "Why days were skipped": "چرا روزها رد شد",

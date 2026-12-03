@@ -4350,6 +4350,7 @@ export default {
   "Where": "Ahol",
   "Where are you starting from?": "Honnan indulsz?",
   "Where to look:": "Hol érdemes megnézni:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Amíg az időzítő visszaszámlál, az edzésnapló többé nem gördül magától. A napló növekszik, így az időzítő látható marad.",
   "Whole Body Health Physical Therapy": "Egész test egészségének fizikoterápiája",
   "Whole foot on the step": "Egész láb a lépcsőn",
   "Why days were skipped": "Miért hagyták ki a napokat",

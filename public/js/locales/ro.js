@@ -4350,6 +4350,7 @@ export default {
   "Where": "Unde",
   "Where are you starting from?": "De unde începi?",
   "Where to look:": "Unde să te uiți:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "În timp ce un cronometru numără invers, jurnalul de exerciții nu se mai derulează singur. Jurnalul crește, astfel încât cronometrul rămâne la vedere.",
   "Whole Body Health Physical Therapy": "Terapie fizică pentru sănătatea întregului corp",
   "Whole foot on the step": "Picior întreg pe treaptă",
   "Why days were skipped": "De ce au fost omise zile",

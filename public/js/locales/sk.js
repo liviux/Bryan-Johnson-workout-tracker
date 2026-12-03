@@ -4350,6 +4350,7 @@ export default {
   "Where": "Kde",
   "Where are you starting from?": "Odkiaľ začínaš?",
   "Where to look:": "Kde hľadať:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Kým časovač odpočítava, denník cvičení sa už neposúva sám. Záznam sa zväčšuje, takže časovač zostáva viditeľný.",
   "Whole Body Health Physical Therapy": "Fyzikálna terapia pre zdravie celého tela",
   "Whole foot on the step": "Celá noha na schode",
   "Why days were skipped": "Prečo boli preskočené dni",

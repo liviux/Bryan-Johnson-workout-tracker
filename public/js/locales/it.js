@@ -4350,6 +4350,7 @@ export default {
   "Where": "Dove",
   "Where are you starting from?": "Da dove parti?",
   "Where to look:": "Dove guardare:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Mentre un timer esegue il conto alla rovescia, il registro degli esercizi non scorre più da solo. Il registro cresce in modo che il timer rimanga visibile.",
   "Whole Body Health Physical Therapy": "Terapia fisica per la salute di tutto il corpo",
   "Whole foot on the step": "Tutto il piede sul gradino",
   "Why days were skipped": "Perché i giorni sono stati saltati",

@@ -4350,6 +4350,7 @@ export default {
   "Where": "在哪里",
   "Where are you starting from?": "你的起点是？",
   "Where to look:": "看哪里：",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "当计时器倒计时时，锻炼日志不再自行滚动。日志不断增长，因此计时器始终处于可见状态。",
   "Whole Body Health Physical Therapy": "全身健康物理治疗",
   "Whole foot on the step": "整个脚踩在台阶上",
   "Why days were skipped": "跳过原因",

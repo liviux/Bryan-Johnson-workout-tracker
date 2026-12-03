@@ -4350,6 +4350,7 @@ export default {
   "Where": "どこ",
   "Where are you starting from?": "どこから始めますか?",
   "Where to look:": "どこを見るべきか:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "タイマーがカウントダウンしている間、エクササイズ ログが自動的にスクロールしなくなりました。ログが大きくなるため、タイマーが表示されたままになります。",
   "Whole Body Health Physical Therapy": "全身の健康理学療法",
   "Whole foot on the step": "足全体をステップに乗せる",
   "Why days were skipped": "なぜ日数が飛ばされたのか",

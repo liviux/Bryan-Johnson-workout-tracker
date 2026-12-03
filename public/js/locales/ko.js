@@ -4350,6 +4350,7 @@ export default {
   "Where": "어디",
   "Where are you starting from?": "어디에서 출발하시나요?",
   "Where to look:": "볼 수 있는 곳:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "타이머가 카운트다운되는 동안 운동 기록은 더 이상 저절로 스크롤되지 않습니다. 로그가 커지므로 타이머가 계속 표시됩니다.",
   "Whole Body Health Physical Therapy": "전신건강 물리치료",
   "Whole foot on the step": "계단에 발 전체",
   "Why days were skipped": "며칠을 건너뛴 이유",

@@ -4350,6 +4350,7 @@ export default {
   "Where": "جہاں",
   "Where are you starting from?": "آپ کہاں سے شروع کر رہے ہیں؟",
   "Where to look:": "کہاں دیکھنا ہے:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "جب ٹائمر کاؤنٹ ڈاؤن ہوتا ہے، ورزش لاگ اب خود سے اسکرول نہیں ہوتا ہے۔ لاگ بڑھتا ہے لہذا ٹائمر نظر میں رہتا ہے۔",
   "Whole Body Health Physical Therapy": "پورے جسم کی صحت جسمانی تھراپی",
   "Whole foot on the step": "قدم پر پورا پاؤں",
   "Why days were skipped": "دن کیوں چھوڑے گئے۔",

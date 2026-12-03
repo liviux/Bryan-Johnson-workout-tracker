@@ -4350,6 +4350,7 @@ export default {
   "Where": "أين",
   "Where are you starting from?": "من أي مستوى تبدأ؟",
   "Where to look:": "أين تنظر:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "أثناء العد التنازلي للمؤقت، لم يعد سجل التمرين يتم تمريره من تلقاء نفسه. ينمو السجل بحيث يظل المؤقت ظاهرًا.",
   "Whole Body Health Physical Therapy": "العلاج الطبيعي لصحة الجسم بالكامل",
   "Whole foot on the step": "القدم كلها على الخطوة",
   "Why days were skipped": "أسباب تخطي الأيام",

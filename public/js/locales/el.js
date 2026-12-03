@@ -4350,6 +4350,7 @@ export default {
   "Where": "Οπου",
   "Where are you starting from?": "Από πού ξεκινάς;",
   "Where to look:": "Πού να κοιτάξετε:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Ενώ ένας χρονοδιακόπτης μετράει αντίστροφα, το αρχείο καταγραφής ασκήσεων δεν μετακινείται πλέον από μόνο του. Το αρχείο καταγραφής μεγαλώνει, ώστε ο χρονοδιακόπτης να παραμένει σε προβολή.",
   "Whole Body Health Physical Therapy": "Ολόσωμη Υγεία Φυσικοθεραπεία",
   "Whole foot on the step": "Ολόκληρο το πόδι στο βήμα",
   "Why days were skipped": "Γιατί παραλείφθηκαν οι μέρες",

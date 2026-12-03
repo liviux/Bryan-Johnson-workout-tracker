@@ -4350,6 +4350,7 @@ export default {
   "Where": "Hvor",
   "Where are you starting from?": "Hvor starter du fra?",
   "Where to look:": "Hvor skal du se:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Mens en tidtaker teller ned, ruller ikke treningsloggen lenger av seg selv. Loggen vokser slik at tidtakeren forblir synlig.",
   "Whole Body Health Physical Therapy": "Fysioterapi for hele kroppen",
   "Whole foot on the step": "Hele foten på trinnet",
   "Why days were skipped": "Hvorfor dager ble hoppet over",

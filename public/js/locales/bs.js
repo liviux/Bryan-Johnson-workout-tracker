@@ -4350,6 +4350,7 @@ export default {
   "Where": "Gdje",
   "Where are you starting from?": "odakle pocinjes?",
   "Where to look:": "Gdje pogledati:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Dok tajmer odbrojava, dnevnik vježbi se više ne pomiče sam. Dnevnik raste tako da tajmer ostaje na vidiku.",
   "Whole Body Health Physical Therapy": "Fizikalna terapija zdravlja cijelog tijela",
   "Whole foot on the step": "Cijelo stopalo na stepenicama",
   "Why days were skipped": "Zašto su dani preskočeni",

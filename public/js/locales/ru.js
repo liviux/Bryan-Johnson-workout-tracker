@@ -4350,6 +4350,7 @@ export default {
   "Where": "Где",
   "Where are you starting from?": "Откуда вы начинаете?",
   "Where to look:": "Где искать:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Пока таймер ведет обратный отсчет, журнал тренировок больше не прокручивается сам по себе. Журнал увеличивается, поэтому таймер остается в поле зрения.",
   "Whole Body Health Physical Therapy": "Физиотерапия для здоровья всего тела",
   "Whole foot on the step": "Вся нога на ступеньке",
   "Why days were skipped": "Почему дни были пропущены",

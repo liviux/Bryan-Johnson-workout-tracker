@@ -4350,6 +4350,7 @@ export default {
   "Where": "কোথায়",
   "Where are you starting from?": "আপনি কোথা থেকে শুরু করছেন?",
   "Where to look:": "কোথায় দেখবেন:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "একটি টাইমার কাউন্ট ডাউন করার সময়, ব্যায়াম লগটি আর নিজে থেকে স্ক্রোল করে না। লগ বড় হয় তাই টাইমারটি দৃশ্যমান থাকে।",
   "Whole Body Health Physical Therapy": "পুরো শরীরের স্বাস্থ্য শারীরিক থেরাপি",
   "Whole foot on the step": "ধাপে পুরো পা",
   "Why days were skipped": "কেন দিন বাদ পড়েছে",

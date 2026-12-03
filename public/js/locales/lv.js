@@ -4350,6 +4350,7 @@ export default {
   "Where": "Kur",
   "Where are you starting from?": "No kurienes jūs sākat?",
   "Where to look:": "Kur meklēt:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Kamēr taimeris skaita atpakaļ, vingrinājumu žurnāls vairs neritina pats no sevis. Žurnāls aug, tāpēc taimeris paliek redzams.",
   "Whole Body Health Physical Therapy": "Visa ķermeņa veselības fizikālā terapija",
   "Whole foot on the step": "Visa kāja uz pakāpiena",
   "Why days were skipped": "Kāpēc dienas tika izlaistas",

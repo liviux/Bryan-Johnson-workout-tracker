@@ -4350,6 +4350,7 @@ export default {
   "Where": "Ở đâu",
   "Where are you starting from?": "Bạn đang bắt đầu từ đâu?",
   "Where to look:": "Nơi để tìm:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Trong khi đồng hồ đếm ngược, nhật ký bài tập không còn tự cuộn nữa. Nhật ký tăng lên để bộ đếm thời gian vẫn ở chế độ xem.",
   "Whole Body Health Physical Therapy": "Vật lý trị liệu sức khỏe toàn thân",
   "Whole foot on the step": "Cả bàn chân trên bước đi",
   "Why days were skipped": "Tại sao ngày bị bỏ qua",

@@ -4350,6 +4350,7 @@ export default {
   "Where": "Nerede",
   "Where are you starting from?": "Nereden başlıyorsun?",
   "Where to look:": "Nereye bakmalı:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Zamanlayıcı geri sayım yaparken egzersiz günlüğü artık kendi kendine kaydırılmaz. Günlük büyür, böylece zamanlayıcı görünümde kalır.",
   "Whole Body Health Physical Therapy": "Tüm Vücut Sağlığı Fizik Tedavi",
   "Whole foot on the step": "Bütün ayak basamakta",
   "Why days were skipped": "Günler neden atlandı?",

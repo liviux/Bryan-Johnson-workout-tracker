@@ -699,6 +699,8 @@ details[data-addon]:not([open]) .addon-chevron { transform: rotate(-90deg); }
 .guided-tool-body [data-tool-panel="videos"] .video-tabs { order: 4; }
 .guided .logger { gap: 8px; }
 .guided .sets { width: fit-content; max-width: 100%; gap: 6px; max-height: 156px; overflow-y: auto; padding: 8px 10px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface-2); }
+/* A running timer needs room. Let the set box grow instead of scrolling it. */
+.sets:has(.timer-slot:not(:empty)) { max-height: none; overflow-y: visible; }
 .guided .set-row { gap: 8px; }
 .guided .set-row .n { min-width: 3.4em; font-size: 0.7rem; }
 .guided .set-field .input.num { width: 72px; min-height: 30px; padding: 3px 2px; font-size: 0.88rem; border-radius: var(--r-sm); background: var(--surface); }

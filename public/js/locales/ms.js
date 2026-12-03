@@ -4350,6 +4350,7 @@ export default {
   "Where": "di mana",
   "Where are you starting from?": "Anda bermula dari mana?",
   "Where to look:": "Di mana untuk melihat:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Semasa pemasa mengira detik, log latihan tidak lagi menatal sendiri. Log berkembang supaya pemasa kekal dalam paparan.",
   "Whole Body Health Physical Therapy": "Terapi Fizikal Kesihatan Seluruh Badan",
   "Whole foot on the step": "Seluruh kaki di atas langkah",
   "Why days were skipped": "Mengapa hari dilangkau",

@@ -4350,6 +4350,7 @@ export default {
   "Where": "Dónde",
   "Where are you starting from?": "¿Por dónde empiezas?",
   "Where to look:": "Dónde mirar:",
+  "While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.": "Mientras un cronómetro cuenta atrás, el registro de ejercicios ya no se desplaza por sí solo. El registro crece para que el cronómetro permanezca a la vista.",
   "Whole Body Health Physical Therapy": "Fisioterapia para la salud de todo el cuerpo",
   "Whole foot on the step": "Todo el pie en el escalón.",
   "Why days were skipped": "Por qué se omitieron días",

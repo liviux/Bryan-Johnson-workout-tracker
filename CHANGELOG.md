@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.1] - 2026-12-03
+
+### Fixed
+- While a timer counts down, the exercise log no longer scrolls on its own. The log grows so the timer stays in view.
+
 ## [2.0.0] - 2026-11-30
 
 ### Added
