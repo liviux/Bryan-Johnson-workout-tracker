@@ -235,9 +235,9 @@ export function startGuided(date, onExit) {
       <span class="eyebrow${s.scope !== "main" ? " addon" : ""}">${esc(s.item.group || s.block)}${s.round ? ` · ${t("Round {round} of {rounds}", { round: s.round, rounds: s.rounds })}` : ""}</span>
       <h2 class="display" style="font-size:2.1rem;line-height:1">${esc(s.item.label ? personalize(s.item.label, p) : ex.name)}</h2>
       <div class="guided-tools" role="group" aria-label="${esc(t("Exercise details"))}">
-        <button type="button" class="btn sm ghost" data-tool="how" aria-expanded="true">${icon("list", "sm")} ${t("How to")}</button>
-        <button type="button" class="btn sm ghost" data-tool="note" aria-expanded="false">${icon("note", "sm")} ${t("Note")}</button>
-        <button type="button" class="btn sm ghost" data-tool="videos" aria-expanded="false">${icon("video", "sm")} ${t("Videos")}${bryanCount ? ` <small class="tab-bryan">${t("Bryan")}</small>` : ""}</button>
+        <button type="button" class="btn sm ghost" data-tool="how" aria-expanded="true">${icon("list", "sm")} ${t("How to")} ${icon("chevronD", "sm tool-chevron")}</button>
+        <button type="button" class="btn sm ghost" data-tool="note" aria-expanded="false">${icon("note", "sm")} ${t("Note")} ${icon("chevronD", "sm tool-chevron")}</button>
+        <button type="button" class="btn sm ghost" data-tool="videos" aria-expanded="false">${icon("video", "sm")} ${t("Videos")}${bryanCount ? ` <small class="tab-bryan">${t("Bryan")}</small>` : ""} ${icon("chevronD", "sm tool-chevron")}</button>
       </div>
       <div class="guided-tool-body">
         <section data-tool-panel="how">${exerciseInfoHtml(ex)}</section>

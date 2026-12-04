@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.2] - 2026-12-04
+
+### Changed
+- The set box in a guided workout now fills the side panel, so the sets and their timers keep the same width on every step.
+- The How to, Note and Videos tabs in a guided workout now show a small chevron, so it's clear that the panel opens and closes.
+
 ## [2.0.1] - 2026-12-03
 
 ### Fixed
